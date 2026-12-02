@@ -122,8 +122,15 @@ Non è necessario disinstallare Garmin Connect.
 6. Rimuovere il vecchio PRG di MusicaBiciIT.
 7. Copiare il nuovo file PRG nella cartella GARMIN/APPS.
 8. Scollegare il Garmin in sicurezza.
-9. Avviare il widget MusicaBiciIT.
+9. Riavviare il Garmin.
+10. Accedere a Menu → Impostazioni → Sistema → Gestione widget.
+11. Individuare **musica bici** e attivare l'interruttore (verde).
+12. Verificare il collegamento Bluetooth tramite Garmin Connect.
+13. Avviare MusicaBiciIT sullo smartphone.
+14. Aprire il widget musica bici sul Garmin.
+15. Avviare la riproduzione musicale sullo smartphone.
 
+Il percorso delle impostazioni può variare in base al modello Garmin Edge.
 IMPORTANTE: non installare contemporaneamente più versioni del widget MusicaBiciIT.
 
 ## ⚠️ Accesso alle notifiche su Xiaomi e Redmi
@@ -207,9 +214,17 @@ If an existing application uses a different signing certificate, uninstalling th
 5. Remove the previous MusicaBiciIT PRG.
 6. Copy the new PRG into GARMIN/APPS.
 7. Safely disconnect your Garmin.
-8. Open the MusicaBiciIT widget.
+8. Restart your Garmin.
+9. Go to Menu → Settings → System → Widget Management.
+10. Find **musica bici** and enable the switch (green).
+11. Verify the Bluetooth connection through Garmin Connect.
+12. Start MusicaBiciIT on your smartphone.
+13. Open the musica bici widget on your Garmin.
+14. Start music playback on your smartphone.
 
-Do not install multiple versions of the widget simultaneously.
+The settings menu may vary depending on your Garmin Edge model.
+
+**IMPORTANT:** Do not install multiple versions of the MusicaBiciIT widget simultaneously.
 
 ### Development status
 
