@@ -19,12 +19,22 @@ MusicaBiciIT has been approved for publication and is now available on the Garmi
 ## 🚀 Latest Release
 
 - Android: V5.6.2 WIRELESS
-- Garmin Widget: V5.5.5 MULTIDEVICE
-- Release: 02/12/2026
+- Garmin Widget: V5.5.6 QR MULTIDEVICE
+- First release: 02/12/2026
+- Updated / Aggiornamento: 03/12/2026
 - Android 8.0 o superiore / Android 8.0 or later
 - Connect IQ Store: pubblicazione approvata / publication approved
 
 [![Download](https://img.shields.io/badge/Download-V5.6.2-green)](https://github.com/martinobasile/MusicaBiciIT/releases/tag/v5.6.2)
+
+## 🆕 Garmin V5.5.6 QR MULTIDEVICE
+
+- Nuova schermata di benvenuto con QR Code per accedere al repository ufficiale e scaricare gratuitamente l'app Android.
+- Inquadrare il codice con la fotocamera dello smartphone e aprire il collegamento.
+- Premere CONTINUE / OK oppure toccare il pulsante sul display compatibile per accedere ai comandi musicali.
+- Android V5.6.2 WIRELESS rimane invariata.
+
+**English:** The new welcome screen displays a QR code linking to the official repository for the free Android companion app. Scan it with your smartphone camera, then press CONTINUE / OK or tap the on-screen button on compatible touchscreen devices. Android V5.6.2 WIRELESS remains unchanged.
 
 ## 🇮🇹 Funzionalità
 
@@ -49,11 +59,11 @@ MusicaBiciIT has been approved for publication and is now available on the Garmi
 - Migliorata la gestione della registrazione del listener Garmin
 - Comunicazione bidirezionale Android-Garmin
 - APK Android firmato
-- Widget V5.5.5 MULTIDEVICE
+- Widget V5.5.6 QR MULTIDEVICE
 - File PRG dedicati per otto modelli Garmin Edge
-- Funzionamento verificato su Garmin Edge 530 reale
+- Funzionamento della precedente versione Garmin V5.5.5 verificato su Garmin Edge 530 reale
 - Pubblicazione ufficiale sul Connect IQ Store
-- Installazione tramite Connect IQ Store verificata su Edge 530
+- Installazione della V5.5.5 tramite Connect IQ Store verificata su Edge 530
 - Controlli musicali verificati dopo l'installazione dallo store
 
 ## 🎧 Lettori musicali testati
@@ -102,7 +112,7 @@ L'installazione tramite Connect IQ Store non richiede il collegamento del Garmin
 
 ### Metodo alternativo: installazione manuale PRG
 
-Garmin Widget V5.5.5 MULTIDEVICE.
+Garmin Widget V5.5.6 QR MULTIDEVICE.
 
 Scaricare esclusivamente il file PRG corrispondente al proprio modello Garmin.
 
@@ -110,7 +120,7 @@ Download only the PRG file matching your Garmin model.
 
 | Garmin Edge | Download PRG | Stato / Status |
 |---|---|---|
-| Edge 530 | [⬇️ Download](https://github.com/martinobasile/MusicaBiciIT/releases/download/v5.6.2/MusicaBiciIT_Edge530.prg) | ✅ Testato / Tested |
+| Edge 530 | [⬇️ Download](https://github.com/martinobasile/MusicaBiciIT/releases/download/v5.6.2/MusicaBiciIT_Edge530.prg) | V5.5.5 testata su dispositivo reale; V5.5.6 compilata / V5.5.5 hardware-tested; V5.5.6 built |
 | Edge 540 | [⬇️ Download](https://github.com/martinobasile/MusicaBiciIT/releases/download/v5.6.2/MusicaBiciIT_Edge540.prg) | Compilato / Built |
 | Edge 830 | [⬇️ Download](https://github.com/martinobasile/MusicaBiciIT/releases/download/v5.6.2/MusicaBiciIT_Edge830.prg) | Compilato / Built |
 | Edge 840 | [⬇️ Download](https://github.com/martinobasile/MusicaBiciIT/releases/download/v5.6.2/MusicaBiciIT_Edge840.prg) | Compilato / Built |
@@ -123,7 +133,9 @@ Download only the PRG file matching your Garmin model.
 
 Il Garmin Edge 530 è stato testato su dispositivo reale con Android V5.6.2 WIRELESS e Widget V5.5.5.
 
-È stata verificata anche l'installazione tramite Connect IQ Store e il corretto funzionamento dei comandi musicali.
+È stata verificata anche l'installazione della V5.5.5 tramite Connect IQ Store e il corretto funzionamento dei comandi musicali.
+
+La V5.5.6 QR è stata compilata per tutti gli otto modelli. La schermata QR e la conferma tramite touchscreen sono state verificate nel simulatore Edge 830. La verifica della nuova versione su dispositivi reali resta da completare.
 
 Gli altri sette modelli sono stati compilati individualmente e attendono la verifica su dispositivi reali.
 
@@ -306,6 +318,10 @@ Dopo l'installazione:
 
 Il percorso delle impostazioni può variare in base al modello Garmin Edge.
 
+### Schermata iniziale QR Code (V5.5.6)
+
+Alla prima apertura, se compare la schermata di benvenuto, inquadrare il QR Code con lo smartphone per raggiungere il repository ufficiale e scaricare l'APK Android. Se l'app Android è già installata, non occorre scaricarla nuovamente. Premere CONTINUE / OK con il tasto di selezione oppure toccare il pulsante sul display compatibile per proseguire.
+
 ## 11. Prima connessione e sincronizzazione musicale
 
 1. Attivare il Bluetooth dello smartphone.
@@ -455,9 +471,11 @@ MusicaBiciIT is an independent music control project designed for Garmin Edge cy
 ## Current versions
 
 - Android V5.6.2 WIRELESS
-- Garmin Widget V5.5.5 MULTIDEVICE
+- Garmin Widget V5.5.6 QR MULTIDEVICE
 - Android 8.0 or later
 - Officially published on the Garmin Connect IQ Store
+- Updated: 03/12/2026
+- V5.5.6 adds a QR code welcome screen for Android companion app downloads
 
 ## Features
 
@@ -618,6 +636,10 @@ If the device is shown as incompatible, verify that a supported Garmin Edge is s
 
 The settings menu may vary depending on the Garmin Edge model.
 
+### QR code welcome screen (V5.5.6)
+
+On first launch, if the welcome screen appears, scan the QR code with your smartphone camera to open the official repository and download the Android APK. If the Android app is already installed, there is no need to download it again. Press CONTINUE / OK using the select button or tap the on-screen button on compatible touchscreen devices to proceed.
+
 ## 10. First connection
 
 1. Enable Bluetooth.
@@ -696,9 +718,11 @@ If the widget is missing, verify that installation has completed and enable it i
 
 ## Development status
 
-Garmin Edge 530 has been successfully tested on physical hardware.
+Garmin Edge 530 has been successfully tested on physical hardware with widget V5.5.5.
 
-Installation from the official Connect IQ Store and subsequent music control operation have also been successfully verified on Edge 530.
+Installation of V5.5.5 from the official Connect IQ Store and subsequent music control operation have also been successfully verified on Edge 530.
+
+V5.5.6 QR has been built for all eight models. The QR welcome screen and touchscreen confirmation have been checked in the Edge 830 simulator. Physical hardware testing of the new version is pending.
 
 Dedicated PRG files have been compiled for Edge 540, 830, 840, 1030, 1030 Plus, 1040 and 1050.
 
